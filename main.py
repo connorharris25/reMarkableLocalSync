@@ -11,7 +11,7 @@ BACKUP_ALL_NOTEBOOKS = True
 
 # PARENT_DIRECTORY
 # Full path to the parent output folder. All disk writes will occur inside this directory.
-PARENT_DIRECTORY = Path("C:/temp")
+PARENT_DIRECTORY = Path("D:\\")
 
 # OUTPUT_FILE_FORMAT
 # Options: pdf, rmdoc, both
